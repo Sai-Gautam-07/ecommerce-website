@@ -1,6 +1,7 @@
 # E-Commerce Website
 
 A responsive front-end e-commerce website built using HTML, CSS, and JavaScript.
+
 This project focuses on creating a modern shopping interface with clean UI design and interactive user experience.
 
 ## Features
